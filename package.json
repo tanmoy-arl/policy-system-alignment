@@ -1,0 +1,33 @@
+{
+  "name": "policy-system-alignment",
+  "version": "1.0.0",
+  "description": "OpenCode agent + skill: check any policy or SOP against live system business logic (ARL-Source code + PeopleDeskARL data) and produce a System Alignment Report, a BRD and a draft email to HR/IT.",
+  "bin": {
+    "policy-system-alignment": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "agents",
+    "skills",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-agent",
+    "opencode-skill",
+    "policy",
+    "sop",
+    "brd",
+    "system-alignment",
+    "peopledesk"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanmoy-arl/policy-system-alignment.git"
+  },
+  "homepage": "https://github.com/tanmoy-arl/policy-system-alignment#readme"
+}
